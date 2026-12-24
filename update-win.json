@@ -3,8 +3,8 @@
   "version": "1.0.31",
   "versionCode": 1031,
   "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.31/lingting-desktop-1.0.31-x64.msi",
-  "sha256": "a49aa3ceb58bcf9399c32fe58ba172183356ae29ae374dbdbe24c3c227d16f33",
+  "sha256": "ecabc0c935bc0a957c95312d999ad0608d82e56546c1c75a656fc25a09e1d810",
   "size": 16982016,
-  "notes": "修改bug：同步跨平台换源回退修复，自动更新迁移到独立公开成品仓库。",
+  "notes": "修改bug：新增下一首预缓存，发现页过滤相声/评书类非音乐歌单，自动更新迁移到独立公开成品仓库。",
   "releasedAt": "2026-12-24"
 }
