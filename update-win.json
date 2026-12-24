@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.31",
-  "version": "1.0.31",
-  "versionCode": 1031,
-  "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.31/lingting-desktop-1.0.31-x64.msi",
-  "sha256": "ecabc0c935bc0a957c95312d999ad0608d82e56546c1c75a656fc25a09e1d810",
-  "size": 16982016,
-  "notes": "修改bug：新增下一首预缓存，发现页过滤相声/评书类非音乐歌单，自动更新迁移到独立公开成品仓库。",
+  "versionName": "1.0.32",
+  "version": "1.0.32",
+  "versionCode": 1032,
+  "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.32/lingting-desktop-1.0.32-x64.msi",
+  "sha256": "872b2201acf5b412e6b736678e551859cb21946edd2c4aa26d27b46f26510a43",
+  "size": 17063936,
+  "notes": "八路并发取址：加密平台 4 路 + 洛雪音源 4 路同时取址并严格探活，先通过先起播；洛雪列表内多个音源脚本各算 1 路，只有 1 个脚本时才在脚本内按平台拆分；收紧演唱会、Live、KTV、翻唱等版本过滤。",
   "releasedAt": "2026-12-24"
 }

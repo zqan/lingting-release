@@ -6,8 +6,8 @@
 
 | 平台 | 版本 | 下载 | 说明 |
 | --- | --- | --- | --- |
-| Windows x64 安装版 | 1.0.31 | [lingting-desktop-1.0.31-x64.msi](https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.31/lingting-desktop-1.0.31-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
-| Android arm64 / x86_64 | 1.0.32 | [lingting-android-1.0.32.apk](https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.32/lingting-android-1.0.32.apk) | versionCode 33，包名 `com.lingting.app` |
+| Windows x64 安装版 | 1.0.32 | [lingting-desktop-1.0.32-x64.msi](https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.32/lingting-desktop-1.0.32-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
+| Android arm64 / x86_64 | 1.0.33 | [lingting-android-1.0.33.apk](https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.33/lingting-android-1.0.33.apk) | versionCode 34，包名 `com.lingting.app` |
 
 校验值见对应 Release 的 `.sha256` 附件。
 
@@ -20,9 +20,11 @@
 
 ## 本版更新
 
-- 电脑版 1.0.31：自动更新源迁移到本仓库；新增下一首预缓存；发现页过滤相声、评书等非音乐歌单。
-- 安卓版 1.0.32：自动更新源迁移到本仓库；洛雪音源失败自动兜底；下一首整首预取到内存，命中后直接内存播放；发现页过滤相声、评书等非音乐歌单。
-- 修改bug：同步跨平台换源回退修复，部分歌曲可继续匹配到可播平台。
+- 八路并发取址：加密平台（music-lib）最多 4 路 + 洛雪音源最多 4 路同时取址，Range 严格探活，首个通过的直接起播。
+- 洛雪多音源参与：音源列表里的多个脚本各算 1 路（最多 4 个脚本），按脚本支持平台自动分配；只有列表里仅剩 1 个脚本时，才在该脚本内按平台拆分 4 路。
+- 版本过滤更严：补充演唱会、巡演、音乐会、cover、KTV 等版本关键词，避免把 Live、翻唱当原曲。
+- 结果联动：并发获胜歌曲自动替换播放队列槽位并更新平台标签；安卓下一首预取与下载同步使用获胜音源。
+- 修改bug。
 
 ## 相关项目
 
