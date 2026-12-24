@@ -3,7 +3,7 @@
   "version": "1.0.31",
   "versionCode": 1031,
   "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.31/lingting-desktop-1.0.31-x64.msi",
-  "sha256": "18247fcf4e5c3af21bd8a713793420cde66b5472df43a90816fca47769e963e5",
+  "sha256": "a49aa3ceb58bcf9399c32fe58ba172183356ae29ae374dbdbe24c3c227d16f33",
   "size": 16982016,
   "notes": "修改bug：同步跨平台换源回退修复，自动更新迁移到独立公开成品仓库。",
   "releasedAt": "2026-12-24"

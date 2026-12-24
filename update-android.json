@@ -2,7 +2,7 @@
   "apk": "https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.32/lingting-android-1.0.32.apk",
   "versionCode": 33,
   "versionName": "1.0.32",
-  "sha256": "1ff997de826486a7bea44091a5bbf778781985f54b535551e7e2d9b9b8964b7b",
+  "sha256": "0e49866f9f704fa13194c53fef1852f049130003b3141d965c2755c1ddf1c283",
   "size": 36946397,
   "notes": "修改bug：同步跨平台换源回退修复，自动更新迁移到独立公开成品仓库。",
   "publishedAt": "2026-12-24"
