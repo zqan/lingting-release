@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.32",
-  "version": "1.0.32",
-  "versionCode": 1032,
-  "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.32/lingting-desktop-1.0.32-x64.msi",
-  "sha256": "872b2201acf5b412e6b736678e551859cb21946edd2c4aa26d27b46f26510a43",
+  "versionName": "1.0.33",
+  "version": "1.0.33",
+  "versionCode": 1033,
+  "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.33/lingting-desktop-1.0.33-x64.msi",
+  "sha256": "4b11afa06b39b03058479930becc33fa7cf23a4464ac14962e22161133a429e4",
   "size": 17063936,
-  "notes": "八路并发取址：加密平台 4 路 + 洛雪音源 4 路同时取址并严格探活，先通过先起播；洛雪列表内多个音源脚本各算 1 路，只有 1 个脚本时才在脚本内按平台拆分；收紧演唱会、Live、KTV、翻唱等版本过滤。",
-  "releasedAt": "2026-12-24"
+  "notes": "音源商店新增「六源合一」v1.7.3（酷狗/酷我/咪咕/汽水/QQ/网易六平台取址，gh-proxy 代理直连）；修改bug。",
+  "releasedAt": "2026-12-25"
 }

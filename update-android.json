@@ -1,9 +1,9 @@
 {
-  "apk": "https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.33/lingting-android-1.0.33.apk",
-  "versionCode": 34,
-  "versionName": "1.0.33",
-  "sha256": "0204614ad097e22410b88bc6ddebb6069b86958c81d62b67a8a2ec5b090e92f6",
-  "size": 37398477,
-  "notes": "八路并发取址：加密平台 4 路 + 洛雪音源 4 路同时取址并严格探活，先通过先起播；洛雪列表内多个音源脚本各算 1 路，只有 1 个脚本时才在脚本内按平台拆分；获胜音源同步更新队列、播放标签与下一首预取。",
-  "publishedAt": "2026-12-24"
+  "apk": "https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.34/lingting-android-1.0.34.apk",
+  "versionCode": 35,
+  "versionName": "1.0.34",
+  "sha256": "fc44daf7edabe9dd18f286b892d4e70d820187dd86acbe63f8d95616ee699ba1",
+  "size": 37398473,
+  "notes": "音源商店新增「六源合一」v1.7.3（酷狗/酷我/咪咕/汽水/QQ/网易六平台取址，gh-proxy 代理直连）；修改bug。",
+  "publishedAt": "2026-12-25"
 }
