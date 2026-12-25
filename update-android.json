@@ -1,9 +1,9 @@
 {
-  "apk": "https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.34/lingting-android-1.0.34.apk",
-  "versionCode": 35,
-  "versionName": "1.0.34",
-  "sha256": "fc44daf7edabe9dd18f286b892d4e70d820187dd86acbe63f8d95616ee699ba1",
-  "size": 37398473,
-  "notes": "音源商店新增「六源合一」v1.7.3（酷狗/酷我/咪咕/汽水/QQ/网易六平台取址，gh-proxy 代理直连）；修改bug。",
+  "apk": "https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.35/lingting-android-1.0.35.apk",
+  "versionCode": 36,
+  "versionName": "1.0.35",
+  "sha256": "f81bdea4885df7ff1fa9c3bc0963cacf409a82cea3619939323752d5018f8182",
+  "size": 37398477,
+  "notes": "音源商店改为在线读取仓库音源清单，新增/删除音源不用再更新 App（断网回退内置清单）；插件市场同样在线增删插件条目、取消来源白名单写死；修改bug。",
   "publishedAt": "2026-12-25"
 }

@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.33",
-  "version": "1.0.33",
-  "versionCode": 1033,
-  "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.33/lingting-desktop-1.0.33-x64.msi",
-  "sha256": "4b11afa06b39b03058479930becc33fa7cf23a4464ac14962e22161133a429e4",
+  "versionName": "1.0.34",
+  "version": "1.0.34",
+  "versionCode": 1034,
+  "url": "https://gitee.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.34/lingting-desktop-1.0.34-x64.msi",
+  "sha256": "af9de463adf34d6e861b7cde013c87b716f8cd7b55adc3205c7cf9b0663c8b6a",
   "size": 17063936,
-  "notes": "音源商店新增「六源合一」v1.7.3（酷狗/酷我/咪咕/汽水/QQ/网易六平台取址，gh-proxy 代理直连）；修改bug。",
+  "notes": "音源商店改为在线读取仓库音源清单，新增/删除音源不用再更新 App（断网回退内置清单）；插件市场同样在线增删插件条目、取消来源白名单写死；修改bug。",
   "releasedAt": "2026-12-25"
 }
