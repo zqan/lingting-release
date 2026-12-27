@@ -1,0 +1,8 @@
+# 成品按二进制处理，避免 Windows 换行转换损坏文件
+*.msi binary
+*.apk binary
+*.exe binary
+*.7z binary
+*.zip binary
+*.png binary
+*.ltp binary

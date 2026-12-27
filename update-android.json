@@ -1,9 +1,9 @@
 {
-  "apk": "https://gitee.com/zqan/lingting-release/releases/download/lingting-android-1.0.35/lingting-android-1.0.35.apk",
+  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.35/lingting-android-1.0.35.apk",
   "versionCode": 36,
   "versionName": "1.0.35",
-  "sha256": "f81bdea4885df7ff1fa9c3bc0963cacf409a82cea3619939323752d5018f8182",
-  "size": 37398477,
+  "sha256": "613134d626acfc7989adbe89afe13a417d00daf1d538d55246ed5292c19939c0",
+  "size": 38556390,
   "notes": "音源商店改为在线读取仓库音源清单，新增/删除音源不用再更新 App（断网回退内置清单）；插件市场同样在线增删插件条目、取消来源白名单写死；修改bug。",
   "publishedAt": "2026-12-25"
 }

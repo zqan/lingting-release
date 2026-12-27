@@ -1,0 +1,163 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "mlib2",
+      "source": "mlib2",
+      "name": "加密平台2",
+      "version": "1.0.0",
+      "author": "聆听",
+      "note": "B站 + 咪咕 + 汽水 + GD 音乐台 · 密码启动 · 四路并发",
+      "description": "四个来源合并为一个插件：取址逻辑全部放在签名插件包的本地 JS 脚本里（不编进 App），安装后需在插件设置输入启动口令后以最多 4 路参与统一并发取址（加密平台关闭时同样参与）。后续同类来源统一写进加密平台2，不再单独发布插件。",
+      "engine": "js",
+      "hosts": [
+        "api.bilibili.com",
+        "www.bilibili.com",
+        "*.bilivideo.com",
+        "i0.hdslb.com",
+        "c.musicapp.migu.cn",
+        "app.c.nf.migu.cn",
+        "music.migu.cn",
+        "api.qishui.com",
+        "beta-luna.douyin.com",
+        "vod-luna.douyin.com",
+        "*.douyinvod.com",
+        "223.5.5.5",
+        "1.12.12.12",
+        "music-api.gdstudio.xyz",
+        "music.gdstudio.xyz",
+        "*.gdstudio.xyz"
+      ],
+      "capabilities": [
+        "audio.resolve"
+      ],
+      "file": "mlib2.ltp",
+      "url": "https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib2.ltp",
+      "encrypted": true,
+      "sha256": "5edb8a9fe90e6e18911e5daf1fbbe5bedf8a3058ab8335f3ad5861da86835453",
+      "kind": "provider"
+    },
+    {
+      "id": "store",
+      "source": "store",
+      "name": "音源商店",
+      "version": "1.1.0",
+      "author": "聆听",
+      "note": "在线音源清单 + 断网兜底目录",
+      "description": "在线音源清单读取、解析和断网兜底目录全部在签名插件脚本里完成，不编进 App。安装并开启后可在「音源商店」浏览并下载在线洛雪音源；目录更新只需发新插件包，不用更新 App。",
+      "engine": "js",
+      "hosts": [
+        "gitee.com"
+      ],
+      "capabilities": [
+        "source.store"
+      ],
+      "file": "store.ltp",
+      "url": "https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
+      "encrypted": true,
+      "sha256": "c774673dc0508f26f00dfc40dfce051c425d130b4e74b5ab831931d56f4cf8c7",
+      "kind": "provider"
+    },
+    {
+      "id": "mlib",
+      "source": "mlib",
+      "name": "加密平台",
+      "version": "1.1.0",
+      "author": "聆听",
+      "note": "11 平台直连 · 部分歌曲需登录会员账号",
+      "description": "搜索、歌单、榜单、歌词、取址全部在签名插件脚本里自带的 11 平台客户端完成，不编进 App。输入密码启动后参与并发取址；部分版权/会员歌曲需要先在「设置 → 平台登录」登录对应平台账号，未登录时会自动跳转洛雪音源。后续更新平台接口只需更新插件包，不用更新 App。",
+      "engine": "js",
+      "hosts": [
+        "music.163.com",
+        "*.music.163.com",
+        "*.y.qq.com",
+        "*.gtimg.cn",
+        "*.qqmusic.qq.com",
+        "*.kugou.com",
+        "*.kuwo.cn",
+        "*.migu.cn",
+        "*.music.migu.cn",
+        "api.qishui.com",
+        "www.qishui.com",
+        "*.douyin.com",
+        "*.douyinvod.com",
+        "music.91q.com",
+        "*.91q.com",
+        "itunes.apple.com",
+        "music.apple.com",
+        "rss.applemarketingtools.com",
+        "rss.marketingtools.apple.com",
+        "*.bilibili.com",
+        "*.bilivideo.com",
+        "*.hdslb.com",
+        "*.joox.com",
+        "*.jamendo.com"
+      ],
+      "capabilities": [
+        "music.search",
+        "music.playlistSearch",
+        "music.playlistDetail",
+        "music.charts",
+        "music.chartSongs",
+        "music.lyric",
+        "audio.resolve",
+        "audio.play"
+      ],
+      "file": "mlib.ltp",
+      "url": "https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib.ltp",
+      "encrypted": true,
+      "sha256": "dafd53f00e72a6e52c9b0528dcd23116204df4db7198b8fc065861e58242b6b8",
+      "kind": "provider"
+    },
+    {
+      "id": "fm",
+      "source": "fm",
+      "name": "FM 电台",
+      "version": "1.1.0",
+      "author": "聆听",
+      "note": "在线电台列表 + 自动更新 + 播放",
+      "description": "电台国家/地区清单、M3U 列表拉取与多镜像回退全部在签名插件脚本里完成，不编进 App。安装后底部出现「电台」入口，点击电台即可播放；只保留列表与播放，不含探活测速。",
+      "engine": "js",
+      "hosts": [
+        "cdn.jsdelivr.net",
+        "fastly.jsdelivr.net",
+        "gcore.jsdelivr.net",
+        "raw.githubusercontent.com",
+        "github.com"
+      ],
+      "capabilities": [
+        "radio.countries",
+        "radio.stations"
+      ],
+      "file": "fm.ltp",
+      "url": "https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/fm.ltp",
+      "encrypted": true,
+      "sha256": "09c362b5697ba177c8d54d5bb317fa0a959856de931544a57e1285b10bf3552a",
+      "kind": "provider"
+    },
+    {
+      "id": "meta",
+      "source": "meta",
+      "name": "封面歌词",
+      "version": "1.1.0",
+      "author": "聆听",
+      "note": "歌词 + 封面加速 · 插件并发取源",
+      "description": "歌词并发询问网易云与 LRCLIB，封面并发询问网易云专辑图与 iTunes，逻辑全部在签名插件脚本里完成，不编进 App。安装后接管歌词与封面补全，第一个可用结果立即生效。",
+      "engine": "js",
+      "hosts": [
+        "music.163.com",
+        "lrclib.net",
+        "itunes.apple.com"
+      ],
+      "capabilities": [
+        "music.lyric",
+        "music.cover"
+      ],
+      "file": "meta.ltp",
+      "url": "https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/meta.ltp",
+      "encrypted": true,
+      "sha256": "4bce80e17c59e7563a20e21aa2716bef7321b778798109159017b1cd280a1f7f",
+      "kind": "provider"
+    }
+  ]
+}
