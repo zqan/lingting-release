@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.34",
-  "version": "1.0.34",
-  "versionCode": 1034,
-  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.34/lingting-desktop-1.0.34-x64.msi",
-  "sha256": "af9de463adf34d6e861b7cde013c87b716f8cd7b55adc3205c7cf9b0663c8b6a",
-  "size": 17063936,
-  "notes": "音源商店改为在线读取仓库音源清单，新增/删除音源不用再更新 App（断网回退内置清单）；插件市场同样在线增删插件条目、取消来源白名单写死；修改bug。",
-  "releasedAt": "2026-12-25"
+  "versionName": "1.0.35",
+  "version": "1.0.35",
+  "versionCode": 1035,
+  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.35/lingting-desktop-1.0.35-x64.msi",
+  "sha256": "6d10fbc5b6870ecab22e641a61f59b61e00fa367b2686eb39d852ebbb0ddb273",
+  "size": 17555456,
+  "notes": "插件市场与音源商店支持 GitHub 主仓库 / Gitee 备用仓库切换，默认 GitHub 并保存选择；GitHub 插件市场合并社区插件，音源商店按所选仓库读取并带断网兜底；修改 bug。",
+  "releasedAt": "2026-12-27"
 }

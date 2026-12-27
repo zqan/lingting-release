@@ -13,10 +13,16 @@
 
 | 平台 | 版本 | 下载 | 说明 |
 | --- | --- | --- | --- |
-| Windows x64 安装版 | 1.0.34 | [lingting-desktop-1.0.34-x64.msi](https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.34/lingting-desktop-1.0.34-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
-| Android arm64 / x86_64 | 1.0.35 | [lingting-android-1.0.35.apk](https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.35/lingting-android-1.0.35.apk) | versionCode 36，包名 `com.lingting.app` |
+| Windows x64 安装版 | 1.0.35 | [lingting-desktop-1.0.35-x64.msi](https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.35/lingting-desktop-1.0.35-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
+| Android arm64 / x86_64 | 1.0.36 | [lingting-android-1.0.36.apk](https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.36/lingting-android-1.0.36.apk) | versionCode 37，包名 `com.lingting.app` |
 
 校验值见对应 Release 的 `.sha256` 附件，也随文件放在 `成品/` 目录。
+
+## 本版更新（1.0.35 / 1.0.36）
+
+- 插件市场与音源商店新增「仓库来源」切换：**GitHub 主仓库**（默认）/ **Gitee 备用仓库**，选择结果自动保存。
+- GitHub 插件市场合并社区插件，音源商店按所选仓库读取清单并保留断网兜底目录。
+- 修改 bug。
 
 ## 自动更新清单
 
