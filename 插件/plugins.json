@@ -27,7 +27,7 @@
         "audio.resolve"
       ],
       "file": "mlib3.ltp",
-      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib3.ltp",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib3.ltp",
       "encrypted": true,
       "sha256": "2350a295cd5eac11f085b9bce8624c1d9f74d7a43a54a82d954a1a6a279b6f97",
       "kind": "provider",
@@ -72,7 +72,7 @@
         "audio.resolve"
       ],
       "file": "mlib2.ltp",
-      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib2.ltp",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib2.ltp",
       "encrypted": true,
       "sha256": "7974afe89caaede555415279911addc96763d49321690c92af0aa625aabe4478",
       "kind": "provider",
@@ -106,7 +106,7 @@
         "source.store"
       ],
       "file": "store.ltp",
-      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
       "encrypted": true,
       "sha256": "6a388136dc0ac44d1c61bde9a8c2b5fd375960bbe91a07a040865859908a0265",
       "kind": "provider"
@@ -157,7 +157,7 @@
         "audio.play"
       ],
       "file": "mlib.ltp",
-      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib.ltp",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib.ltp",
       "encrypted": true,
       "sha256": "dafd53f00e72a6e52c9b0528dcd23116204df4db7198b8fc065861e58242b6b8",
       "kind": "provider"
@@ -187,7 +187,7 @@
         "radio.stations"
       ],
       "file": "fm.ltp",
-      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/fm.ltp",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/fm.ltp",
       "encrypted": true,
       "sha256": "ed3ca8e76cb901f899acc68053c99de740a48fd5e1dbc48850c203c4199cee32",
       "kind": "provider"
@@ -211,7 +211,7 @@
         "music.cover"
       ],
       "file": "meta.ltp",
-      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/meta.ltp",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/meta.ltp",
       "encrypted": true,
       "sha256": "4bce80e17c59e7563a20e21aa2716bef7321b778798109159017b1cd280a1f7f",
       "kind": "provider"
