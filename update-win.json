@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.35",
-  "version": "1.0.35",
-  "versionCode": 1035,
-  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.35/lingting-desktop-1.0.35-x64.msi",
-  "sha256": "6d10fbc5b6870ecab22e641a61f59b61e00fa367b2686eb39d852ebbb0ddb273",
+  "versionName": "1.0.36",
+  "version": "1.0.36",
+  "versionCode": 1036,
+  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.36/lingting-desktop-1.0.36-x64.msi",
+  "sha256": "971c31c3dd0b2963f667464ddbc161f42281b3feb84a40fc7fe4e4cf0484ffd9",
   "size": 17555456,
-  "notes": "插件市场与音源商店支持 GitHub 主仓库 / Gitee 备用仓库切换，默认 GitHub 并保存选择；GitHub 插件市场合并社区插件，音源商店按所选仓库读取并带断网兜底；修改 bug。",
+  "notes": "GitHub 下载与插件、音源商店请求改为多线路自动回退：优先 cfgh.ikgy.top，失败依次切换备用代理与直连；修改 bug。",
   "releasedAt": "2026-12-27"
 }

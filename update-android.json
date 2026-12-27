@@ -1,9 +1,9 @@
 {
-  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.36/lingting-android-1.0.36.apk",
-  "versionCode": 37,
-  "versionName": "1.0.36",
-  "sha256": "43d408e56b78bcf75dd8b077509c7b243e3bd63df0db440735e2c187271cfbf3",
-  "size": 38229874,
-  "notes": "插件市场与音源商店支持 GitHub 主仓库 / Gitee 备用仓库切换，默认 GitHub 并保存选择；GitHub 插件市场合并社区插件，音源商店按所选仓库读取并带断网兜底；修改 bug。",
+  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.37/lingting-android-1.0.37.apk",
+  "versionCode": 38,
+  "versionName": "1.0.37",
+  "sha256": "07c111a8dfcaffed65aa62fb402c3af5b25834777858ddf848ad3e43111423d2",
+  "size": 38229878,
+  "notes": "GitHub 下载与插件、音源商店请求改为多线路自动回退：优先 cfgh.ikgy.top，失败依次切换备用代理与直连；修改 bug。",
   "publishedAt": "2026-12-27"
 }
