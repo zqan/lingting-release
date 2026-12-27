@@ -32,7 +32,7 @@
         "audio.resolve"
       ],
       "file": "mlib2.ltp",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib2.ltp",
+      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib2.ltp",
       "encrypted": true,
       "sha256": "5edb8a9fe90e6e18911e5daf1fbbe5bedf8a3058ab8335f3ad5861da86835453",
       "kind": "provider"
@@ -41,12 +41,15 @@
       "id": "store",
       "source": "store",
       "name": "音源商店",
-      "version": "1.3.1",
+      "version": "1.3.2",
       "author": "聆听",
       "note": "在线音源清单 + 双仓库（GitHub 主 / Gitee 备）",
       "description": "支持 GitHub 主仓库与 Gitee 备用仓库的音源清单读取、解析和断网兜底目录，全部在签名插件脚本里完成，不编进 App；双端可随时切换仓库。",
       "engine": "js",
       "hosts": [
+        "cfgh.ikgy.top",
+        "ghproxy.felicity.land",
+        "github.tbap.top",
         "gh-proxy.com",
         "raw.githubusercontent.com",
         "gitee.com"
@@ -55,9 +58,9 @@
         "source.store"
       ],
       "file": "store.ltp",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
+      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
       "encrypted": true,
-      "sha256": "9c6ab0a8e41e03f4af3da7694e928a893886527260bccf140f18aeb3f8cc02d9",
+      "sha256": "6a388136dc0ac44d1c61bde9a8c2b5fd375960bbe91a07a040865859908a0265",
       "kind": "provider"
     },
     {
@@ -106,7 +109,7 @@
         "audio.play"
       ],
       "file": "mlib.ltp",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib.ltp",
+      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib.ltp",
       "encrypted": true,
       "sha256": "dafd53f00e72a6e52c9b0528dcd23116204df4db7198b8fc065861e58242b6b8",
       "kind": "provider"
@@ -115,7 +118,7 @@
       "id": "fm",
       "source": "fm",
       "name": "FM 电台",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "author": "聆听",
       "note": "在线电台列表 + 自动更新 + 播放",
       "description": "电台国家/地区清单、M3U 列表拉取与多镜像回退全部在签名插件脚本里完成，不编进 App。安装后底部出现「电台」入口，点击电台即可播放；只保留列表与播放，不含探活测速。",
@@ -124,6 +127,10 @@
         "cdn.jsdelivr.net",
         "fastly.jsdelivr.net",
         "gcore.jsdelivr.net",
+        "cfgh.ikgy.top",
+        "ghproxy.felicity.land",
+        "github.tbap.top",
+        "gh-proxy.com",
         "raw.githubusercontent.com",
         "github.com"
       ],
@@ -132,9 +139,9 @@
         "radio.stations"
       ],
       "file": "fm.ltp",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/fm.ltp",
+      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/fm.ltp",
       "encrypted": true,
-      "sha256": "72638eb42d0c3e6f86121a9be834e5d34897d4a058ec80d080633af916503be5",
+      "sha256": "ed3ca8e76cb901f899acc68053c99de740a48fd5e1dbc48850c203c4199cee32",
       "kind": "provider"
     },
     {
@@ -156,7 +163,7 @@
         "music.cover"
       ],
       "file": "meta.ltp",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/meta.ltp",
+      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/meta.ltp",
       "encrypted": true,
       "sha256": "4bce80e17c59e7563a20e21aa2716bef7321b778798109159017b1cd280a1f7f",
       "kind": "provider"
