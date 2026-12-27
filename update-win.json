@@ -1,10 +1,10 @@
 {
-  "versionName": "1.0.36",
-  "version": "1.0.36",
-  "versionCode": 1036,
-  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.36/lingting-desktop-1.0.36-x64.msi",
-  "sha256": "971c31c3dd0b2963f667464ddbc161f42281b3feb84a40fc7fe4e4cf0484ffd9",
-  "size": 17555456,
-  "notes": "GitHub 下载与插件、音源商店请求改为多线路自动回退：优先 cfgh.ikgy.top，失败依次切换备用代理与直连；修改 bug。",
-  "releasedAt": "2026-12-27"
+  "sha256": "cb1f53f8699fe6a017f0fbecb42502de15e2b9a9b5f2f51189fa72f2076efbc5",
+  "version": "1.0.37",
+  "size": 17596416,
+  "notes": "新增「加密平台3」口令插件与通用加密/并发插件架构：插件可声明适配器与并发度并自动接入统一并发取址，安装不弹窗、后续加插件无需升级主体；补齐脉冲响应卷积、扩展 IIR 与 Equalizer APO 导入等音效能力，优化 AutoEQ 自适应；修改 bug。",
+  "releasedAt": "2026-12-27",
+  "versionCode": 1037,
+  "versionName": "1.0.37",
+  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.37/lingting-desktop-1.0.37-x64.msi"
 }

@@ -2,10 +2,50 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "mlib3",
+      "source": "mlib3",
+      "name": "加密平台3",
+      "version": "1.0.0",
+      "author": "聆听",
+      "note": "酷我 + 网易云 + QQ 音乐 + 酷狗 + 音乐库 · 密码启动 · 五路并发",
+      "description": "五个来源合并为一个签名插件：取址逻辑全部放在签名插件包的本地 JS 脚本里（不编进 App），安装后需在插件设置输入启动口令后以最多 5 路参与统一并发取址（加密平台关闭时同样参与）。包含酷我、网易云、QQ 音乐、酷狗与音乐库（音乐库接口较慢，超时内会跳过，不影响其它四路）。",
+      "engine": "js",
+      "hosts": [
+        "nmobi.kuwo.cn",
+        "mobi.kuwo.cn",
+        "music.163.com",
+        "u.y.qq.com",
+        "y.qq.com",
+        "api.vkeys.cn",
+        "mobiles.kugou.com",
+        "trackercdn.kugou.com",
+        "yinyueku.cn",
+        "music.nxinxz.com",
+        "musicapi.haitangw.net"
+      ],
+      "capabilities": [
+        "audio.resolve"
+      ],
+      "file": "mlib3.ltp",
+      "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib3.ltp",
+      "encrypted": true,
+      "sha256": "2350a295cd5eac11f085b9bce8624c1d9f74d7a43a54a82d954a1a6a279b6f97",
+      "kind": "provider",
+      "auth": "password",
+      "adapters": [
+        "kw",
+        "wy",
+        "tx",
+        "kg",
+        "yyk"
+      ],
+      "concurrency": 5
+    },
+    {
       "id": "mlib2",
       "source": "mlib2",
       "name": "加密平台2",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": "聆听",
       "note": "B站 + 咪咕 + 汽水 + GD 音乐台 · 密码启动 · 四路并发",
       "description": "四个来源合并为一个插件：取址逻辑全部放在签名插件包的本地 JS 脚本里（不编进 App），安装后需在插件设置输入启动口令后以最多 4 路参与统一并发取址（加密平台关闭时同样参与）。后续同类来源统一写进加密平台2，不再单独发布插件。",
@@ -34,8 +74,16 @@
       "file": "mlib2.ltp",
       "url": "https://cfgh.ikgy.top/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/mlib2.ltp",
       "encrypted": true,
-      "sha256": "5edb8a9fe90e6e18911e5daf1fbbe5bedf8a3058ab8335f3ad5861da86835453",
-      "kind": "provider"
+      "sha256": "7974afe89caaede555415279911addc96763d49321690c92af0aa625aabe4478",
+      "kind": "provider",
+      "auth": "password",
+      "adapters": [
+        "bili",
+        "mg",
+        "qs",
+        "gd"
+      ],
+      "concurrency": 4
     },
     {
       "id": "store",
