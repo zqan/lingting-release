@@ -41,13 +41,14 @@
       "id": "store",
       "source": "store",
       "name": "音源商店",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "author": "聆听",
       "note": "在线音源清单 + 断网兜底目录",
       "description": "在线音源清单读取、解析和断网兜底目录全部在签名插件脚本里完成，不编进 App。安装并开启后可在「音源商店」浏览并下载在线洛雪音源；目录更新只需发新插件包，不用更新 App。",
       "engine": "js",
       "hosts": [
-        "gitee.com"
+        "gh-proxy.com",
+        "raw.githubusercontent.com"
       ],
       "capabilities": [
         "source.store"
@@ -55,7 +56,7 @@
       "file": "store.ltp",
       "url": "https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
       "encrypted": true,
-      "sha256": "c774673dc0508f26f00dfc40dfce051c425d130b4e74b5ab831931d56f4cf8c7",
+      "sha256": "56135bb3ba5cd48ea2515da69d7978b54567ab401270961060b1297198171c22",
       "kind": "provider"
     },
     {
