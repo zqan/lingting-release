@@ -15,8 +15,7 @@
     {
       "title": "大鱼 Fish",
       "file": "大鱼 Fish.js",
-      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/pdone/lx-music-source/main/fish/latest.js",
-      "note": "可用 · fish_music 1.9.0 · 原仓库 pdone/lx-music-source/fish"
+      "note": "可用 · fish_music 1.10.5 · by 大鱼吃小鱼"
     },
     {
       "title": "HelloWorld",
@@ -58,7 +57,7 @@
       "title": "六源合一",
       "file": "六源合一.js",
       "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/plugins/lx.plugin.js",
-      "note": "可用 · 六源合一 v1.7.3 · by 研发1号 · 原仓库 hebijunge/musicfree-plugins"
+      "note": "可用 · 六源合一 v1.7.5 · by hebijunge · 原仓库 hebijunge/musicfree-plugins"
     },
     {
       "title": "星澜 XingLan",
@@ -78,8 +77,8 @@
       "note": "部分可用 · 回避聚合V0.0.1 · v0.0.1 · by 回避"
     },
     {
-      "file": "墨澜音乐源v2.4.0.js",
-      "note": "部分可用 · 墨澜音乐源v2.4.0 · v2.4.0 · by 白姬9527(2449067834)"
+      "file": "墨澜音乐源v2.5.0.js",
+      "note": "部分可用 · 墨澜音乐源v2.5.0 · v2.5.0 · by 白姬9527(2449067834)"
     },
     {
       "file": "栖弦Dev1.1.2蛊.js",
@@ -94,8 +93,8 @@
       "note": "部分可用 · 星海音乐源 v3.2.23 · v3.2.23 · by 万去了了 / 科学大魔王"
     },
     {
-      "file": "椰子音源 春·清明.js",
-      "note": "部分可用 · 椰子音源 春·清明 · v春·清明 · by 椰椰"
+      "file": "拾光音源 春·谷雨.js",
+      "note": "部分可用 · 拾光音源 春·谷雨 · v春·谷雨 · by 栀夏"
     },
     {
       "file": "HYWmusic_公益版-lx_v1.3.2.js",
@@ -104,6 +103,14 @@
     {
       "file": "stellarwave-v0.0.14.js",
       "note": "部分可用 · stellarwave-v0.0.14 · v0.0.14 · by 曦&無名&云汀（Miao-moe）"
+    },
+    {
+      "file": "三音源融合V9.9.9.js",
+      "note": "部分可用 · 三音源融合 · v9.9.9 · by 三源融合"
+    },
+    {
+      "file": "宇宙音源 v1.0.3.js",
+      "note": "部分可用 · 宇宙音源 · v1.0.3 · by Toskysun"
     },
     {
       "file": "聚合音源 2.2.0 轻量版（酷我·网易）.js",
