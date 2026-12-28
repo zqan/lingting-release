@@ -1,10 +1,10 @@
 {
-  "sha256": "cb1f53f8699fe6a017f0fbecb42502de15e2b9a9b5f2f51189fa72f2076efbc5",
-  "version": "1.0.37",
+  "sha256": "0a89730873101dea56eec752100f10c9fee09ff16b5991abf4c053d0f6288f96",
+  "version": "1.0.38",
   "size": 17596416,
-  "notes": "新增「加密平台3」口令插件与通用加密/并发插件架构：插件可声明适配器与并发度并自动接入统一并发取址，安装不弹窗、后续加插件无需升级主体；补齐脉冲响应卷积、扩展 IIR 与 Equalizer APO 导入等音效能力，优化 AutoEQ 自适应；修改 bug。",
-  "releasedAt": "2026-12-27",
-  "versionCode": 1037,
-  "versionName": "1.0.37",
-  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.37/lingting-desktop-1.0.37-x64.msi"
+  "notes": "双端自动更新新增更新通道选择：GitHub 主通道（ghproxy.io 加速）/ Gitee 备用通道（直连），下载失败自动按代理候选回退并校验体积与 SHA256；音源商店「全部导入」完成后弹出成功/失败汇总弹窗并停止进度条闪烁；GitHub 插件与音源下载主代理统一为 ghproxy.io，保留 gh-proxy.com / wget.la / 直连回退；修改 bug。",
+  "releasedAt": "2026-12-28",
+  "versionCode": 1038,
+  "versionName": "1.0.38",
+  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.38/lingting-desktop-1.0.38-x64.msi"
 }

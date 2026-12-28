@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.38",
-  "sha256": "1a496329c5e10e2af3a7f08649462e9359439347c96ccfb74ffeddd34e5b890f",
-  "versionCode": 39,
-  "notes": "新增「加密平台3」口令插件与通用加密/并发插件架构：插件可声明适配器与并发度并自动接入统一并发取址，安装不弹窗、后续加插件无需升级主体；补齐脉冲响应卷积、扩展 IIR 与 Equalizer APO 导入等音效能力，优化 AutoEQ 自适应；修改 bug。",
-  "publishedAt": "2026-12-27",
-  "size": 37732730,
-  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.38/lingting-android-1.0.38.apk"
+  "versionName": "1.0.39",
+  "sha256": "0e8f4b8b97dc347f7885ca95a7985e0843ee4386b1388ba4665f00db39faba44",
+  "versionCode": 40,
+  "notes": "双端自动更新新增更新通道选择：GitHub 主通道（ghproxy.io 加速）/ Gitee 备用通道（直连），下载失败自动按代理候选回退并校验体积与 SHA256；音源商店「全部导入」完成后弹出成功/失败汇总弹窗并停止进度条闪烁；GitHub 插件与音源下载主代理统一为 ghproxy.io，保留 gh-proxy.com / wget.la / 直连回退；修改 bug。",
+  "publishedAt": "2026-12-28",
+  "size": 37732726,
+  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.39/lingting-android-1.0.39.apk"
 }
