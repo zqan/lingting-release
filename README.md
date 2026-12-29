@@ -13,16 +13,16 @@
 
 | 平台 | 版本 | 下载 | 说明 |
 | --- | --- | --- | --- |
-| Windows x64 安装版 | 1.0.38 | [lingting-desktop-1.0.38-x64.msi](https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.38/lingting-desktop-1.0.38-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
-| Android arm64 / x86_64 | 1.0.39 | [lingting-android-1.0.39.apk](https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.39/lingting-android-1.0.39.apk) | versionCode 40，包名 `com.lingting.app` |
+| Windows x64 安装版 | 1.0.39 | [lingting-desktop-1.0.39-x64.msi](https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.39/lingting-desktop-1.0.39-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
+| Android arm64 / x86_64 | 1.0.40 | [lingting-android-1.0.40.apk](https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.40/lingting-android-1.0.40.apk) | versionCode 41，包名 `com.lingting.app` |
 
 校验值见对应 Release 的 `.sha256` 附件，也随文件放在 `成品/` 目录。
 
-## 本版更新（1.0.38 / 1.0.39）
+## 本版更新（1.0.39 / 1.0.40）
 
-- **自动更新双通道**：设置 → 关于新增「更新通道」切换，电脑版与安卓版均可选 `GitHub · ghproxy.io`（主通道，加速）或 `Gitee 备用`（直连）；下载失败自动按代理候选回退，并校验体积与 SHA256。
-- **GitHub 主代理统一为 `ghproxy.io`**：插件市场、音源商店、自动更新与双仓库清单中的 GitHub 直链统一走 `ghproxy.io`，保留 `gh-proxy.com` / `wget.la` / 直连回退。
-- **音源商店「全部导入」完成态修复**：电脑版与安卓版完成后弹出成功/失败数量与失败列表弹窗，进度条停止闪烁。
+- **双端歌曲下载兜底**：按音质阶梯、候选地址与聚合搜索同曲换源多轮重试，下载后校验音频完整性并补齐歌词/封面；安卓改为应用内带请求头与断点续传的下载器。
+- **搜索并发扩展**：搜索同时接入加密平台 X、公开平台 X 与洛雪脚本，统一合并去重排序。
+- **播放与内容增强**：补齐歌词 2.0、本地曲库索引、真无缝播放、插件健康度等能力，并修复全功能测试中的搜索、音质切换、显示与播放恢复问题。
 - 修改 bug。
 
 ## 自动更新清单

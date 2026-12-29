@@ -1,10 +1,10 @@
 {
-  "sha256": "0a89730873101dea56eec752100f10c9fee09ff16b5991abf4c053d0f6288f96",
-  "version": "1.0.38",
-  "size": 17596416,
-  "notes": "双端自动更新新增更新通道选择：GitHub 主通道（ghproxy.io 加速）/ Gitee 备用通道（直连），下载失败自动按代理候选回退并校验体积与 SHA256；音源商店「全部导入」完成后弹出成功/失败汇总弹窗并停止进度条闪烁；GitHub 插件与音源下载主代理统一为 ghproxy.io，保留 gh-proxy.com / wget.la / 直连回退；修改 bug。",
-  "releasedAt": "2026-12-28",
-  "versionCode": 1038,
-  "versionName": "1.0.38",
-  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.38/lingting-desktop-1.0.38-x64.msi"
+  "sha256": "2346540dce52ee78ba20ff50ad6b6733bf0605497881948f07dc623142918961",
+  "version": "1.0.39",
+  "size": 17764352,
+  "notes": "新增双端歌曲下载兜底：按音质阶梯、候选地址与聚合搜索同曲换源多轮重试，下载后校验音频完整性并补齐歌词/封面，安卓改为应用内带请求头与断点续传的下载器；搜索并发接入加密平台X、公开平台X与洛雪脚本；补齐歌词2.0、本地曲库索引、真无缝播放、插件健康度等增强；修复全功能测试中的搜索、音质切换、显示与播放恢复问题。",
+  "releasedAt": "2026-12-29",
+  "versionCode": 1039,
+  "versionName": "1.0.39",
+  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.39/lingting-desktop-1.0.39-x64.msi"
 }

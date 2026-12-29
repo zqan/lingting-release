@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.39",
-  "sha256": "0e8f4b8b97dc347f7885ca95a7985e0843ee4386b1388ba4665f00db39faba44",
-  "versionCode": 40,
-  "notes": "双端自动更新新增更新通道选择：GitHub 主通道（ghproxy.io 加速）/ Gitee 备用通道（直连），下载失败自动按代理候选回退并校验体积与 SHA256；音源商店「全部导入」完成后弹出成功/失败汇总弹窗并停止进度条闪烁；GitHub 插件与音源下载主代理统一为 ghproxy.io，保留 gh-proxy.com / wget.la / 直连回退；修改 bug。",
-  "publishedAt": "2026-12-28",
-  "size": 37732726,
-  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.39/lingting-android-1.0.39.apk"
+  "versionName": "1.0.40",
+  "sha256": "22e1c2a51a0458260d89a1d84f5f0260ce6f3157942e389825efc2ce613833f2",
+  "versionCode": 41,
+  "notes": "新增双端歌曲下载兜底：按音质阶梯、候选地址与聚合搜索同曲换源多轮重试，下载后校验音频完整性并补齐歌词/封面，安卓改为应用内带请求头与断点续传的下载器；搜索并发接入加密平台X、公开平台X与洛雪脚本；补齐歌词2.0、本地曲库索引、真无缝播放、插件健康度等增强；修复全功能测试中的搜索、音质切换、显示与播放恢复问题。",
+  "publishedAt": "2026-12-29",
+  "size": 37880654,
+  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.40/lingting-android-1.0.40.apk"
 }
