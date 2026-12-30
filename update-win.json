@@ -1,10 +1,10 @@
 {
-  "sha256": "2346540dce52ee78ba20ff50ad6b6733bf0605497881948f07dc623142918961",
-  "version": "1.0.39",
-  "size": 17764352,
-  "notes": "新增双端歌曲下载兜底：按音质阶梯、候选地址与聚合搜索同曲换源多轮重试，下载后校验音频完整性并补齐歌词/封面，安卓改为应用内带请求头与断点续传的下载器；搜索并发接入加密平台X、公开平台X与洛雪脚本；补齐歌词2.0、本地曲库索引、真无缝播放、插件健康度等增强；修复全功能测试中的搜索、音质切换、显示与播放恢复问题。",
-  "releasedAt": "2026-12-29",
-  "versionCode": 1039,
-  "versionName": "1.0.39",
-  "url": "https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.39/lingting-desktop-1.0.39-x64.msi"
+  "sha256": "d1af43b2998033440e6d2b8b5354010cb2eda781e777caf54518511767bb9a86",
+  "version": "1.0.40",
+  "size": 17985536,
+  "notes": "新增双端 A-B 循环、睡眠定时（最后 3 秒淡出与播完当前）、桌面 0.5–2× 倍速、重复 3/5 次与听歌统计增强（时间筛选、今日收听与近 14 天每日收听）；跳过静音、多根目录与文件夹层级、书签/笔记并可复用 A-B、应用内标签覆盖；补齐本地曲库移动复用、歌词偏移、桌面在线无缝、CUE 分轨、DSP 预设/电平表/模块旁路、来源健康度、M3U8 互通、交叉淡入淡出、规则/智能歌单、歌词 2.0 对唱/翻译/音译、Last.fm/ListenBrainz 听歌记录与网页授权、Last.fm Now Playing 及本地批量补歌词；修复多项真机与桌面测试问题。",
+  "releasedAt": "2026-12-30",
+  "versionCode": 1040,
+  "versionName": "1.0.40",
+  "url": "https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.40/lingting-desktop-1.0.40-x64.msi"
 }

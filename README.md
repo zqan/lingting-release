@@ -13,17 +13,16 @@
 
 | 平台 | 版本 | 下载 | 说明 |
 | --- | --- | --- | --- |
-| Windows x64 安装版 | 1.0.39 | [lingting-desktop-1.0.39-x64.msi](https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.39/lingting-desktop-1.0.39-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
-| Android arm64 / x86_64 | 1.0.40 | [lingting-android-1.0.40.apk](https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.40/lingting-android-1.0.40.apk) | versionCode 41，包名 `com.lingting.app` |
+| Windows x64 安装版 | 1.0.40 | [lingting-desktop-1.0.40-x64.msi](https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.40/lingting-desktop-1.0.40-x64.msi) | 用户级安装到 `%LOCALAPPDATA%\Programs\聆听`，自动创建桌面/开始菜单快捷方式 |
+| Android arm64 / x86_64 | 1.0.41 | [lingting-android-1.0.41.apk](https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.41/lingting-android-1.0.41.apk) | versionCode 42，包名 `com.lingting.app` |
 
 校验值见对应 Release 的 `.sha256` 附件，也随文件放在 `成品/` 目录。
 
-## 本版更新（1.0.39 / 1.0.40）
+## 本版更新（1.0.40 / 1.0.41）
 
-- **双端歌曲下载兜底**：按音质阶梯、候选地址与聚合搜索同曲换源多轮重试，下载后校验音频完整性并补齐歌词/封面；安卓改为应用内带请求头与断点续传的下载器。
-- **搜索并发扩展**：搜索同时接入加密平台 X、公开平台 X 与洛雪脚本，统一合并去重排序。
-- **播放与内容增强**：补齐歌词 2.0、本地曲库索引、真无缝播放、插件健康度等能力，并修复全功能测试中的搜索、音质切换、显示与播放恢复问题。
-- 修改 bug。
+- **双端体验**：A-B 循环、睡眠定时（最后 3 秒淡出/播完当前）、桌面 0.5–2× 倍速、重复 3/5 次、听歌统计增强（时间筛选/今日收听/近 14 天每日收听）。
+- **第二批功能**：跳过静音、多根目录与文件夹层级、书签/笔记并可复用 A-B、应用内标签覆盖。
+- **开源能力补齐**：本地曲库移动复用、歌词偏移、桌面在线无缝、CUE 分轨、DSP 预设/电平表/模块旁路、来源健康度、M3U8 互通、交叉淡入淡出、规则/智能歌单、歌词 2.0 对唱/翻译/音译、Last.fm/ListenBrainz 听歌记录与网页授权、Last.fm Now Playing、本地批量补歌词；修复多项真机与桌面测试问题。
 
 ## 自动更新清单
 

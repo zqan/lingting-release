@@ -1,9 +1,9 @@
 {
-  "versionName": "1.0.40",
-  "sha256": "22e1c2a51a0458260d89a1d84f5f0260ce6f3157942e389825efc2ce613833f2",
-  "versionCode": 41,
-  "notes": "新增双端歌曲下载兜底：按音质阶梯、候选地址与聚合搜索同曲换源多轮重试，下载后校验音频完整性并补齐歌词/封面，安卓改为应用内带请求头与断点续传的下载器；搜索并发接入加密平台X、公开平台X与洛雪脚本；补齐歌词2.0、本地曲库索引、真无缝播放、插件健康度等增强；修复全功能测试中的搜索、音质切换、显示与播放恢复问题。",
-  "publishedAt": "2026-12-29",
-  "size": 37880654,
-  "apk": "https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.40/lingting-android-1.0.40.apk"
+  "versionName": "1.0.41",
+  "sha256": "a0d82e752cc4d7c9bf7bd30d9e63452ad5ea48d4f1a6ff30df3aa17b55534cb6",
+  "versionCode": 42,
+  "notes": "新增双端 A-B 循环、睡眠定时（最后 3 秒淡出与播完当前）、桌面 0.5–2× 倍速、重复 3/5 次与听歌统计增强（时间筛选、今日收听与近 14 天每日收听）；跳过静音、多根目录与文件夹层级、书签/笔记并可复用 A-B、应用内标签覆盖；补齐本地曲库移动复用、歌词偏移、桌面在线无缝、CUE 分轨、DSP 预设/电平表/模块旁路、来源健康度、M3U8 互通、交叉淡入淡出、规则/智能歌单、歌词 2.0 对唱/翻译/音译、Last.fm/ListenBrainz 听歌记录与网页授权、Last.fm Now Playing 及本地批量补歌词；修复多项真机与桌面测试问题。",
+  "publishedAt": "2026-12-30",
+  "size": 37995350,
+  "apk": "https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-android-1.0.41/lingting-android-1.0.41.apk"
 }
