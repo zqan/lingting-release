@@ -89,17 +89,16 @@
       "id": "store",
       "source": "store",
       "name": "音源商店",
-      "version": "1.3.3",
+      "version": "1.3.4",
       "author": "聆听",
-      "note": "在线音源清单 + 双仓库（GitHub 主 / Gitee 备）",
-      "description": "支持 GitHub 主仓库与 Gitee 备用仓库的音源清单读取、解析和断网兜底目录，全部在签名插件脚本里完成，不编进 App；双端可随时切换仓库。",
+      "note": "在线音源清单（GitHub 主仓库）",
+      "description": "从 GitHub 公开成品仓库读取、解析在线音源清单，内置断网兜底目录，全部在签名插件脚本里完成，不编进 App。",
       "engine": "js",
       "hosts": [
         "ghproxy.io",
         "gh-proxy.com",
         "wget.la",
-        "raw.githubusercontent.com",
-        "gitee.com"
+        "raw.githubusercontent.com"
       ],
       "capabilities": [
         "source.store"
@@ -107,7 +106,7 @@
       "file": "store.ltp",
       "url": "https://ghproxy.io/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/store.ltp",
       "encrypted": true,
-      "sha256": "9a43abe7ffb84f8c59fe7177d47d1e125f411fea7b9b14e78137ebff9f3cb56b",
+      "sha256": "398a1345251c99b3bd3c8939480e055aa1e74eabe44e6643013b4bde56287039",
       "kind": "provider"
     },
     {
@@ -211,7 +210,7 @@
       "file": "meta.ltp",
       "url": "https://ghproxy.io/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/meta.ltp",
       "encrypted": true,
-      "sha256": "4bce80e17c59e7563a20e21aa2716bef7321b778798109159017b1cd280a1f7f",
+      "sha256": "0e890800808a2508ee088b825dd0e0fc7013bd368f8b130d212205deb1ac8d01",
       "kind": "provider"
     }
   ]

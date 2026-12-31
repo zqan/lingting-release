@@ -1,10 +1,10 @@
 {
-  "sha256": "d1af43b2998033440e6d2b8b5354010cb2eda781e777caf54518511767bb9a86",
-  "version": "1.0.40",
-  "size": 17985536,
-  "notes": "新增双端 A-B 循环、睡眠定时（最后 3 秒淡出与播完当前）、桌面 0.5–2× 倍速、重复 3/5 次与听歌统计增强（时间筛选、今日收听与近 14 天每日收听）；跳过静音、多根目录与文件夹层级、书签/笔记并可复用 A-B、应用内标签覆盖；补齐本地曲库移动复用、歌词偏移、桌面在线无缝、CUE 分轨、DSP 预设/电平表/模块旁路、来源健康度、M3U8 互通、交叉淡入淡出、规则/智能歌单、歌词 2.0 对唱/翻译/音译、Last.fm/ListenBrainz 听歌记录与网页授权、Last.fm Now Playing 及本地批量补歌词；修复多项真机与桌面测试问题。",
-  "releasedAt": "2026-12-30",
-  "versionCode": 1040,
-  "versionName": "1.0.40",
-  "url": "https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.40/lingting-desktop-1.0.40-x64.msi"
+  "sha256": "f9d2a89a937d1e8bf3c6f4e87c1844936029cdf453a8de2511b970c8b869674b",
+  "version": "1.0.41",
+  "size": 18034688,
+  "notes": "换源匹配全面收紧：简繁归一、版本类别签名拦截 Live/伴奏/翻唱/DJ/续作/Extended/Nightcore，拉丁歌手防误配；同名不同时长分级（严格 ≤5 秒或 2%，接近档 ≤15 秒只在严格候选失败后兜底并提示时长差异，下载仍严格）。新增「公开平台」插件（网易云/QQ音乐/酷我/酷狗搜索、歌单、12 张榜单与推荐），与现有插件并发，安装/卸载后浏览页即时刷新；安卓新增下载队列（最多 2 首并行、排队进度、防重复下载、空间/码率校验与失败续传）；三音源融合改为作者发布在线地址；清理旧仓库入口，统一 GitHub。",
+  "releasedAt": "2026-12-31",
+  "versionCode": 1041,
+  "versionName": "1.0.41",
+  "url": "https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.41/lingting-desktop-1.0.41-x64.msi"
 }
