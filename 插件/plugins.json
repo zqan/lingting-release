@@ -5,10 +5,10 @@
       "id": "public",
       "source": "public",
       "name": "公开平台",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "author": "聆听",
-      "note": "网易云 + QQ 音乐 + 酷我 + 酷狗 · 搜索 / 歌单 / 榜单 / 推荐",
-      "description": "聚合网易云、QQ音乐、酷我、酷狗的公开搜索、歌单、榜单与推荐接口，逻辑全部在签名插件脚本里完成；搜索已按歌手与歌名相关度排序并过滤翻唱、现场片段与伴奏。歌曲保留平台原生来源与 ID，播放继续交给现有音源，不重复实现取址；安装后搜索、歌单、榜单与推荐自动合并公开平台结果。",
+      "note": "网络公开收集 · 多源搜索 / 歌单 / 榜单 / 推荐 + 五源取址",
+      "description": "接口均来自网络公开收集。聚合网易云、QQ音乐、酷我、酷狗、音乐库的多源搜索、歌单、榜单与推荐，并内置移植自 LenoMusic 的酷我、网易云、QQ 音乐、酷狗、音乐库五路取址。歌曲保留平台原生来源与 ID，搜索与自动换源统一走签名插件包，后续更新来源只需更新插件，不用更新 App。",
       "engine": "js",
       "hosts": [
         "music.163.com",
@@ -21,13 +21,23 @@
         "img2.kuwo.cn",
         "img4.kuwo.cn",
         "kwcdn.kuwo.cn",
+        "nmobi.kuwo.cn",
+        "mobi.kuwo.cn",
         "mobiles.kugou.com",
         "imge.kugou.com",
+        "trackercdn.kugou.com",
         "c.y.qq.com",
         "u.y.qq.com",
         "y.qq.com",
         "y.gtimg.cn",
-        "qpic.y.qq.com"
+        "qpic.y.qq.com",
+        "api.vkeys.cn",
+        "yinyueku.cn",
+        "music.nxinxz.com",
+        "musicapi.haitangw.net",
+        "dm.jfjt.cc",
+        "music.xn--q35am7h.site",
+        "103.79.184.97"
       ],
       "capabilities": [
         "music.search",
@@ -35,20 +45,22 @@
         "music.playlistDetail",
         "music.charts",
         "music.chartSongs",
-        "music.recommend"
+        "music.recommend",
+        "audio.resolve"
       ],
       "file": "public.ltp",
       "url": "https://ghproxy.io/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/public.ltp",
       "encrypted": true,
-      "sha256": "8483636b2f8cd24fe84bb5a8c0c7eb017de3fda599922604a7acd261d7bad3c7",
+      "sha256": "32177a1f750cff023d16ca11c8bea82cc7548f0118ccaa1d17efc09548c96578",
       "kind": "provider",
       "adapters": [
         "wy",
         "tx",
         "kw",
-        "kg"
+        "kg",
+        "yyk"
       ],
-      "concurrency": 4
+      "concurrency": 5
     },
     {
       "id": "mlib3",
