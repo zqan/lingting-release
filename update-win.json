@@ -1,10 +1,10 @@
 {
-  "sha256": "f9d2a89a937d1e8bf3c6f4e87c1844936029cdf453a8de2511b970c8b869674b",
-  "version": "1.0.41",
-  "size": 18034688,
-  "notes": "换源匹配全面收紧：简繁归一、版本类别签名拦截 Live/伴奏/翻唱/DJ/续作/Extended/Nightcore，拉丁歌手防误配；同名不同时长分级（严格 ≤5 秒或 2%，接近档 ≤15 秒只在严格候选失败后兜底并提示时长差异，下载仍严格）。新增「公开平台」插件（网易云/QQ音乐/酷我/酷狗搜索、歌单、12 张榜单与推荐），与现有插件并发，安装/卸载后浏览页即时刷新；安卓新增下载队列（最多 2 首并行、排队进度、防重复下载、空间/码率校验与失败续传）；三音源融合改为作者发布在线地址；清理旧仓库入口，统一 GitHub。",
+  "sha256": "152fd61a9c79a6b9f574f5f4e1e8451f33e66ddcd1ce1b010b2792b7cffc4bc7",
+  "version": "1.0.42",
+  "size": 18030592,
+  "notes": "修复歌手搜索与换源污染：按歌手名搜索时首位歌手完全匹配优先，标题带歌手名的合集/翻唱与现场/DJ/串烧/试听/清唱/加速/降调及 60–90 秒短剪辑统一降权；双端自动换源拒绝“孙燕姿翻唱/伴奏”等伪歌手名与带修饰后缀的歌手包含匹配，保留简繁归一、版本签名拦截与时长分级。公开平台插件 1.1.0（接口来自网络公开收集）：聚合网易云、QQ 音乐、酷我、酷狗、音乐库的搜索/歌单/榜单/推荐，并内置五路取源，播放与自动换源统一走签名插件包。",
   "releasedAt": "2026-12-31",
-  "versionCode": 1041,
-  "versionName": "1.0.41",
-  "url": "https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.41/lingting-desktop-1.0.41-x64.msi"
+  "versionCode": 1042,
+  "versionName": "1.0.42",
+  "url": "https://ghproxy.io/https://github.com/zqan/lingting-release/releases/download/lingting-desktop-1.0.42/lingting-desktop-1.0.42-x64.msi"
 }
