@@ -2,6 +2,55 @@
   "schema": 1,
   "plugins": [
     {
+      "id": "public",
+      "source": "public",
+      "name": "公开平台",
+      "version": "1.0.0",
+      "author": "聆听",
+      "note": "网易云 + QQ 音乐 + 酷我 + 酷狗 · 搜索 / 歌单 / 榜单 / 推荐",
+      "description": "聚合网易云、QQ音乐、酷我、酷狗的公开搜索、歌单、榜单与推荐接口，逻辑全部在签名插件脚本里完成；搜索已按歌手与歌名相关度排序并过滤翻唱、现场片段与伴奏。歌曲保留平台原生来源与 ID，播放继续交给现有音源，不重复实现取址；安装后搜索、歌单、榜单与推荐自动合并公开平台结果。",
+      "engine": "js",
+      "hosts": [
+        "music.163.com",
+        "p1.music.126.net",
+        "p2.music.126.net",
+        "search.kuwo.cn",
+        "wapi.kuwo.cn",
+        "kbangserver.kuwo.cn",
+        "img1.kuwo.cn",
+        "img2.kuwo.cn",
+        "img4.kuwo.cn",
+        "kwcdn.kuwo.cn",
+        "mobiles.kugou.com",
+        "imge.kugou.com",
+        "c.y.qq.com",
+        "u.y.qq.com",
+        "y.qq.com",
+        "y.gtimg.cn",
+        "qpic.y.qq.com"
+      ],
+      "capabilities": [
+        "music.search",
+        "music.playlistSearch",
+        "music.playlistDetail",
+        "music.charts",
+        "music.chartSongs",
+        "music.recommend"
+      ],
+      "file": "public.ltp",
+      "url": "https://ghproxy.io/https://raw.githubusercontent.com/zqan/lingting-release/master/%E6%8F%92%E4%BB%B6/public.ltp",
+      "encrypted": true,
+      "sha256": "8483636b2f8cd24fe84bb5a8c0c7eb017de3fda599922604a7acd261d7bad3c7",
+      "kind": "provider",
+      "adapters": [
+        "wy",
+        "tx",
+        "kw",
+        "kg"
+      ],
+      "concurrency": 4
+    },
+    {
       "id": "mlib3",
       "source": "mlib3",
       "name": "加密平台3",
